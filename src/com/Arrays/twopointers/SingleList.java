@@ -1,6 +1,7 @@
 package com.Arrays.twopointers;
 
 import java.util.ArrayList;
+import java.util.Collections;
 
 public class SingleList {
 
@@ -22,6 +23,11 @@ public class SingleList {
   merged.addAll(list2);
   
   System.out.println("Merged and sort All the elements"+merged);
+  
+  //using predefined 
+  Collections.sort(merged);
+  System.out.println("merged collection sort"+merged);
+  
 	}
 
 }
